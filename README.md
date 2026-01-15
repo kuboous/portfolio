@@ -4,7 +4,7 @@ Osobní webová prezentace studenta multimédií. Projekt slouží jako interakt
 
 Web je navržen s důrazem na moderní UX/UI, tmavý režim a pokročilou interaktivitu pomocí čistého JavaScriptu.
 
-## 🚀 Klíčové funkce a efekty
+##  Klíčové funkce a efekty
 Web využívá řadu dynamických prvků pro zvýšení vizuální atraktivity:
 
 * **Typewriter Effect:** Automatické vypisování a mazání textu v hlavičce ("VIDEOTVORBA", "WEB DESIGN"...), které dynamicky mění zaměření portfolia.
@@ -52,4 +52,5 @@ Projekt je postaven na **Vanilla Stacku** bez externích frameworků, což zaji�
 
 ## cd Spuštění
 Web je statický. Pro spuštění stačí otevřít soubor `index.html` v prohlížeči.
+
 
