@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+/* --- Navigace --- */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-top: 40px;
+    position: relative;
+    z-index: 10;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+nav a.active {
+    color: #F0D676;
+    border-bottom: 2px solid #F0D676;
+    padding-bottom: 5px;
+}
+
+/* --- Hlavní text a tlačítka --- */
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 0 10%;
+    margin-top: 60px;
+    position: relative;
+    z-index: 10;
+}
+
+/* Nová třída pro seskupení tlačítek */
+.button-group {
+    display: flex;
+    gap: 20px;
+    /* Mezera mezi tlačítky */
+    margin-bottom: 10px;
+    /* Zarovnání se spodkem textu */
+}
+
+.cta-button {
+    border: 1px solid #F0D676;
+    color: #fff;
+    padding: 12px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1rem;
+    transition: 0.3s;
+    white-space: nowrap;
+    /* Aby se text nelámal */
+}
+
+.cta-button:hover {
+    background: #F0D676;
+    color: #000;
+}
+
+.text-group h1 {
+    color: #F0D676;
+    font-family: 'Oswald', sans-serif;
+    font-size: 5rem;
+    text-transform: uppercase;
+    line-height: 1;
+    letter-spacing: 2px;
+}
+
+.text-group h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    margin-top: 5px;
+    color: #fff;
+}
+
+.dynamic-subtitle {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    color: #F0D676;
+    /* Different color for emphasis? Or same. Let's use Gold from logo */
+    height: 3rem;
+    /* Fixed height to prevent jumping */
+    line-height: 3rem;
+    /* Vertically center text */
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    /* Space before buttons */
+    overflow: hidden;
+    /* Ensure no spill */
+}
+
+/* Typewriter Cursor */
+.cursor {
+    display: inline-block;
+    width: 3px;
+    background-color: #fff;
+    /* White cursor as requested */
+    animation: blink 1s infinite;
+    margin-left: 10px;
+    /* More space */
+    height: 2.5rem;
+    /* Slightly smaller than line-height */
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+/* --- MŘÍŽKA (GRID) - UPRAVENO --- */
+/* --- MŘÍŽKA (GRID) - UPRAVENO --- */
+.grid-container {
+    position: absolute;
+    /* Tady je změna - odlepíme to od spodu */
+    bottom: 80px;
+    left: 0;
+
+    /* Šířka a výška */
+    width: 82%;
+    height: 40vh;
+    /* Trochu menší výška, aby to vypadalo elegantněji */
+
+    /* Allow silhouette to stick out */
+    overflow: visible;
+}
+
+.grid-inner-mask {
+    position: relative;
+    width: 100%;
+    height: 100%;
+
+    border: 2px solid #ddd;
+    border-left: none;
+
+    /* Zaoblení rohů */
+    border-top-right-radius: 200px;
+    border-bottom-right-radius: 200px;
+
+    overflow: hidden;
+    /* Clips the glow and pattern */
+    z-index: 1;
+}
+
+.glow-effect {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(240, 214, 118, 0.2) 0%, rgba(240, 214, 118, 0) 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.grid-pattern {
+    position: relative;
+    /* Ensure z-index works */
+    z-index: 2;
+    /* Content above glow */
+    width: 100%;
+    height: 100%;
+    /* Zaoblení musí kopírovat rodiče */
+    border-top-right-radius: 198px;
+    border-bottom-right-radius: 198px;
+    overflow: hidden;
+
+    background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.5) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.5) 1px, transparent 1px);
+    background-size: 50px 50px;
+}
+
+/* --- Silueta - UPRAVENO --- */
+.silhouette {
+    position: absolute;
+    /* Nula odspodu znamená, že sedí na spodní lince mřížky */
+    bottom: 0;
+    left: 50%;
+    /* Na střed */
+    transform: translateX(-50%);
+
+    /* Výška přesahuje kontejner */
+    height: 175%;
+    /* Zvětšeno */
+
+    z-index: 5;
+    pointer-events: none;
+}
+
+/* --- Sociální sítě - UPRAVENO --- */
+.socials {
+    position: absolute;
+    /* Zarovnáme je se spodní linkou mřížky */
+    bottom: 85px;
+    right: 50px;
+    display: flex;
+    gap: 20px;
+    z-index: 20;
+}
+
+.socials a {
+    color: #F0D676;
+    font-size: 2rem;
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+
+.socials a:hover {
+    transform: scale(1.1);
+}
+
+/* --- RESPONZIVITA PRO MOBILY (Home) --- */
+@media (max-width: 768px) {
+
+    /* Zmenšení paddingu navigace */
+    nav {
+        padding-top: 20px;
+        gap: 20px;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+    }
+
+    /* Úprava hlavního obsahu */
+    .content {
+        flex-direction: column;
+        /* Pod sebe */
+        align-items: center;
+        /* Na střed */
+        text-align: center;
+        margin-top: 30px;
+        padding: 0 20px;
+    }
+
+    .text-group h1 {
+        font-size: 3.5rem;
+    }
+
+    /* Menší nadpis */
+    .text-group h2 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+
+    /* Centrování podnadpisu (typewriter) */
+    .dynamic-subtitle {
+        justify-content: center;
+    }
+
+    /* Tlačítka pod sebe nebo vedle sebe s menší mezerou */
+    .button-group {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .cta-button {
+        padding: 10px 25px;
+        font-size: 0.9rem;
+    }
+
+    /* Úprava mřížky a siluety */
+    .grid-container {
+        width: 95%;
+        /* Téměř přes celou šířku */
+        height: 35vh;
+        bottom: 70px;
+        /* Trochu níž */
+        border-top-right-radius: 100px;
+        /* Menší radius */
+        border-bottom-right-radius: 100px;
+    }
+
+    .grid-pattern {
+        border-top-right-radius: 98px;
+        border-bottom-right-radius: 98px;
+    }
+
+    .silhouette {
+        height: 120%;
+        /* Přizpůsobení výšky */
+        left: 50%;
+        /* Na střed */
+    }
+
+    /* Ikony srovnáme na střed pod mřížku */
+    .socials {
+        width: 100%;
+        justify-content: center;
+        right: 0;
+        bottom: 20px;
+    }
+}
