@@ -16,7 +16,7 @@ Web využívá řadu dynamických prvků pro zvýšení vizuální atraktivity:
 * **Lightbox Galerie:** Modální okno pro detailní náhledy projektů s využitím delegování událostí (Event Delegation) pro lepší výkon.
 * **Page Fade-in:** Plynulý nástup obsahu při načtení stránky.
 
-## 📂 Struktura souborů
+##  Struktura souborů
 Projekt je rozdělen do logických modulů:
 
 ### Frontend
@@ -30,7 +30,7 @@ Projekt je rozdělen do logických modulů:
 ### Logika (JS)
 * `script.js` – Hlavní soubor obsahující veškerou logiku (Carousel, Typewriter, Parallax, Modal).
 
-### 🏛 Archivované projekty (Složka `Projekty`)
+###  Archivované projekty (Složka `Projekty`)
 Součástí repozitáře jsou plně funkční verze starších školních prací:
 
 1.  **Aurum Verde Hotel**
@@ -38,7 +38,7 @@ Součástí repozitáře jsou plně funkční verze starších školních prací
 2.  **Kavárna Snů**
     * *Cesta:* `Projekty/Programko/`
 
-## 🛠 Použité technologie
+##  Použité technologie
 Projekt je postaven na **Vanilla Stacku** bez externích frameworků, což zajišťuje maximální rychlost načítání a čistotu kódu.
 
 * **HTML5** (Sémantika, Video tagy)
@@ -52,3 +52,4 @@ Projekt je postaven na **Vanilla Stacku** bez externích frameworků, což zaji�
 
 ## cd Spuštění
 Web je statický. Pro spuštění stačí otevřít soubor `index.html` v prohlížeči.
+
